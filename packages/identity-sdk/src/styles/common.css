@@ -1,0 +1,62 @@
+.sdk-card {
+  background: var(--sdk-color-surface);
+  border: 1px solid var(--sdk-color-border);
+  border-radius: var(--sdk-radius-lg);
+  box-shadow: var(--sdk-shadow-sm);
+}
+
+.sdk-label {
+  display: block;
+  margin-bottom: var(--sdk-space-2);
+  font-size: var(--sdk-font-size-sm);
+  color: var(--sdk-color-text);
+  font-weight: 600;
+}
+
+.sdk-input {
+  width: 100%;
+  min-height: 40px;
+  padding: 0 var(--sdk-space-3);
+  border: 1px solid var(--sdk-color-border);
+  border-radius: var(--sdk-radius-md);
+  background: var(--sdk-color-surface);
+  color: var(--sdk-color-text);
+  font-size: var(--sdk-font-size-md);
+  /* Inherit the host application's typeface */
+  font-family: inherit;
+}
+
+.sdk-input:focus {
+  outline: none;
+  box-shadow: var(--sdk-focus-ring);
+  border-color: var(--sdk-color-primary);
+}
+
+.sdk-button {
+  min-height: 40px;
+  padding: 0 var(--sdk-space-4);
+  border: 0;
+  border-radius: var(--sdk-radius-md);
+  background: var(--sdk-color-primary);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  /* Inherit the host application's typeface */
+  font-family: inherit;
+}
+
+.sdk-button:hover {
+  background: var(--sdk-color-primary-hover);
+}
+
+.sdk-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.sdk-errorText {
+  margin-top: var(--sdk-space-1);
+  color: var(--sdk-color-error);
+  font-size: var(--sdk-font-size-sm);
+}

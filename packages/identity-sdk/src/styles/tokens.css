@@ -1,0 +1,42 @@
+:root {
+  /*
+   * Colors — fall back to host app CSS custom properties when available.
+   * Host apps built with the SkyRent design system get automatic visual
+   * consistency at zero configuration cost. Any other host can override
+   * these by setting --color-* on :root or a wrapper element.
+   */
+  --sdk-color-primary: var(--color-primary, #2563eb);
+  --sdk-color-primary-hover: var(--color-primary-hover, #1d4ed8);
+  --sdk-color-border: var(--color-border, #d1d5db);
+  --sdk-color-text: var(--color-text, #111827);
+  --sdk-color-muted: var(--color-text-secondary, #6b7280);
+  --sdk-color-surface: var(--color-surface, #ffffff);
+  --sdk-color-surface-muted: var(--color-bg, #f9fafb);
+  --sdk-color-error: var(--color-error, #dc2626);
+  --sdk-color-success: var(--color-success, #16a34a);
+
+  /* Border radius */
+  --sdk-radius-sm: var(--radius-sm, 6px);
+  --sdk-radius-md: var(--radius-md, 8px);
+  --sdk-radius-lg: var(--radius-lg, 12px);
+
+  /* Spacing */
+  --sdk-space-1: 4px;
+  --sdk-space-2: 8px;
+  --sdk-space-3: 12px;
+  --sdk-space-4: 16px;
+  --sdk-space-5: 20px;
+  --sdk-space-6: 24px;
+
+  /* Typography */
+  --sdk-font-size-sm: 14px;
+  --sdk-font-size-md: 16px;
+  --sdk-font-size-lg: 18px;
+
+  /* Shadows */
+  --sdk-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --sdk-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  /* Focus */
+  --sdk-focus-ring: 0 0 0 3px rgba(37, 99, 235, 0.18);
+}

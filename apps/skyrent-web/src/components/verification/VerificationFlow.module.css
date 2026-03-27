@@ -1,0 +1,325 @@
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.stepIndicator {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: var(--space-8);
+}
+
+.stepCircle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: var(--font-size-sm);
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.stepCircleUpcoming {
+  background: var(--color-border);
+  color: var(--color-text-secondary);
+}
+
+.stepCircleActive {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.stepCircleDone {
+  background: var(--color-success);
+  color: #fff;
+}
+
+.stepConnector {
+  width: 60px;
+  height: 2px;
+  background: var(--color-border);
+  transition: background 0.2s;
+}
+
+.stepConnectorDone {
+  background: var(--color-success);
+}
+
+.stepHeading {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  margin-bottom: var(--space-2);
+}
+
+.stepSubtext {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  margin-bottom: var(--space-6);
+}
+
+.btnNextFull {
+  margin-top: var(--space-5);
+  width: 100%;
+  padding: 0.875rem;
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 700;
+  font-size: var(--font-size-base);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btnNextFull:hover {
+  background: var(--color-primary-hover);
+}
+
+.btnRow {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+.btnBack {
+  padding: 0.75rem var(--space-5);
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--color-border);
+  color: var(--color-text);
+  font-weight: 600;
+  font-size: var(--font-size-base);
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+
+.btnBack:hover {
+  background: var(--color-border-strong);
+}
+
+.btnNext {
+  flex: 1;
+  padding: 0.75rem;
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 700;
+  font-size: var(--font-size-base);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btnNext:not(:disabled):hover {
+  background: var(--color-primary-hover);
+}
+
+.btnNext:disabled {
+  background: var(--color-text-tertiary);
+  cursor: not-allowed;
+}
+
+.btnVerify {
+  flex: 1;
+  padding: 0.75rem;
+  border: none;
+  border-radius: var(--radius-md);
+  background: var(--color-success);
+  color: #fff;
+  font-weight: 700;
+  font-size: var(--font-size-base);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.verifyingScreen {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.spinner {
+  display: block;
+  animation: spin 0.8s linear infinite;
+  color: var(--color-primary);
+  margin: 0 auto var(--space-6);
+}
+
+.verifyingHeading {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+  margin-bottom: var(--space-2);
+}
+
+.verifyingSubtext {
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-sm);
+}
+
+.resultHeader {
+  text-align: center;
+  margin-bottom: var(--space-6);
+}
+
+.resultStatusIcon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--space-4);
+}
+
+.resultStatusIconVerified {
+  background: var(--color-success-light);
+  border: 2px solid var(--color-success-border);
+  color: var(--color-success);
+}
+
+.resultStatusIconFailed {
+  background: var(--color-error-light);
+  border: 2px solid #fecaca;
+  color: var(--color-error);
+}
+
+.resultHeading {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  margin-bottom: var(--space-1);
+}
+
+.resultHeadingVerified {
+  color: var(--color-success);
+}
+
+.resultHeadingFailed {
+  color: var(--color-error);
+}
+
+.resultScore {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.identityCard {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  background: var(--color-bg);
+  display: flex;
+  gap: var(--space-5);
+  align-items: flex-start;
+  margin-bottom: var(--space-6);
+}
+
+.selfieAvatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.selfieVerified {
+  border: 3px solid var(--color-success);
+}
+
+.selfieFailed {
+  border: 3px solid var(--color-error);
+}
+
+.identityDetails {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.identityFieldLabel {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: var(--color-text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 3px;
+}
+
+.identityFieldValue {
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  line-height: 1.4;
+  margin-top: 2px;
+}
+
+.btnProceed {
+  width: 100%;
+  padding: 1rem;
+  background: var(--color-success);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-weight: 700;
+  font-size: var(--font-size-base);
+  transition: background 0.15s;
+}
+
+.btnExit {
+  flex: 1;
+  padding: 0.875rem;
+  background: var(--color-border);
+  color: var(--color-text);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-weight: 700;
+  font-size: var(--font-size-base);
+  transition: background 0.15s;
+}
+
+.btnExit:hover {
+  background: var(--color-border-strong);
+}
+
+.errorScreen {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.errorIcon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--color-error-light);
+  border: 2px solid #fecaca;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--space-4);
+  color: var(--color-error);
+}
+
+.errorHeading {
+  color: var(--color-error);
+  margin-bottom: var(--space-2);
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+}
+
+.errorMessage {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-8);
+  font-size: var(--font-size-sm);
+  line-height: 1.55;
+}
